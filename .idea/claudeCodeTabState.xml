@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ClaudeCodeTabState">
+    <option name="tabSessions">
+      <map>
+        <entry key="0">
+          <value>
+            <TabSessionState>
+              <option name="projectPath" value="D:\baox\hm-insurance\agent-service" />
+              <option name="provider" value="dsh" />
+              <option name="cwd" value="D:\baox\hm-insurance\agent-service" />
+              <option name="model" value="auto" />
+              <option name="permissionMode" value="default" />
+              <option name="reasoningEffort" value="medium" />
+              <option name="claudeSupplierId" value="__session_supplier_unavailable__" />
+              <option name="codexSupplierId" value="__session_supplier_unavailable__" />
+              <option name="ompApprovalMode" value="" />
+              <option name="reviewTargetId" value="4b2121ff-33b3-4f60-b6e0-85ea0a5ce6ea" />
+            </TabSessionState>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
